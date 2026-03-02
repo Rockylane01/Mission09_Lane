@@ -17,6 +17,15 @@ function Heading() {
   )
 }
 
+function Description() {
+  return (
+    <>
+      <p>Here you can find information about the colleges participating in the March Madness tournament.
+        Further information about each team will be available later as development continues. :)</p>
+    </>
+  )
+}
+
 function Team({name, mascot, location}: {name: string, mascot: string, location: string}) {
   return (
     <>
@@ -42,6 +51,7 @@ function App() {
   return (
     <>
       <Heading />
+      <Description />
       <TeamList />
     </>
   );
